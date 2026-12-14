@@ -1,0 +1,54 @@
+@use '../abstracts/mixins' as *;
+
+/* 
+**********************************************************************************************
+*Cards*
+**********************************************************************************************
+*/
+.card-ghost {
+	border: 2px solid #3a84f3;
+	border: 2px solid var(--sec);
+	padding: 2rem;
+}
+.card-ghost img {
+	width: 100%;
+}
+.card {
+	background: var(--light);
+	border-radius: 8px;
+	display: block;
+	margin-bottom: 1rem;
+	padding: 2rem;
+	position: relative;
+	z-index: 9;
+}
+.card-title {
+	margin-bottom: 0;
+}
+.card img {
+	border-radius: 8px;
+	position: relative;
+	width: 100%;
+	height: auto;
+}
+.cardimg {
+	border-radius: 8px;
+	border: 1px solid var(--light);
+}
+.card-snippet {
+	padding: 0;
+}
+.card-body {
+	padding: 0 2rem 2rem 2rem;
+}
+.mini-cards .card {
+	padding: 0;
+}
+@include up(900px) {
+	.extender__card {
+		padding-left: 5rem;
+		padding-right: 5rem;
+		margin-left: -10rem;
+		margin-right: -10rem;
+	}
+}

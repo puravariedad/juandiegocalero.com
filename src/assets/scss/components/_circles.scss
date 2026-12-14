@@ -1,0 +1,46 @@
+/* 
+**********************************************************************************************
+*Circles*
+**********************************************************************************************
+*/
+.circle {
+	background: var(--bg);
+	border: 3px solid;
+	border-radius: 100%;
+	display: block;
+	text-align: center;
+}
+.circle-year {
+	line-height: 5em;
+	height: 5em;
+	margin-top: 1em;
+	width: 5em;
+}
+.circle-month,
+.circle-year {
+	border-color: var(--prim);
+}
+.circle-month {
+	line-height: 4em;
+	height: 4em;
+	font-size: 0.9em;
+	margin-left: 1em;
+	margin-top: 3em;
+	width: 4em;
+}
+.timestamp {
+	position: relative;
+	z-index: 9;
+}
+.date:after {
+	border-left: 3px solid var(--prim);
+	content: "";
+	display: inline-block;
+	left: 2.5em;
+	height: 100%;
+	position: absolute;
+	z-index: 0;
+}
+.timestampLast .date:after {
+	height: 0;
+}

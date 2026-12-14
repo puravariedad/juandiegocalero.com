@@ -1,0 +1,29 @@
+@use '../abstracts/mixins' as *;
+
+/* 
+***********************************************
+*Heroe*
+***********************************************
+*/
+.heroe {
+	margin-bottom: 3rem;
+}
+.heroe h1,
+.heroe h2 {
+	margin-bottom: 1rem;
+	margin-top: 0.5rem;
+}
+.heroe-action {
+	margin-top: 2rem;
+}
+@include down(900px) {
+	.heroe-action {
+		display: flex;
+		gap: 0.5rem;
+	}
+	.heroe-action .btn {
+		font-size: 0.9rem;
+		padding: 0.75rem 1rem;
+		white-space: nowrap;
+	}
+}

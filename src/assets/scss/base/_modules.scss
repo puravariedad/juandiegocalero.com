@@ -1,0 +1,57 @@
+/* 
+**********************************************************************************************
+*Modules*
+**********************************************************************************************
+*/
+.rmvlist ul {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	width: 100%;
+}
+.rmvlist li {
+	display: inline;
+	margin: 0;
+	padding: 0;
+}
+.prim {
+	color: var(--light);
+	background: var(--prim);
+}
+.light {
+	background: var(--light);
+}
+.claim {
+	padding: 2rem;
+	text-align: center;
+}
+.info {
+	border: 2px solid var(--prim);
+	border-radius: 50%;
+	display: inline-block;
+	font-weight: 700;
+	line-height: 0.25rem;
+	padding: 1rem;
+}
+.alert {
+	border-radius: 8px;
+}
+.chev {
+	fill: var(--prim);
+	height: auto;
+	width: 1.5rem;
+}
+.chev-l {
+	margin-right: 1rem;
+	transform: rotate(90deg);
+}
+.chev-r {
+	margin-left: 1rem;
+	transform: rotate(-90deg);
+}
+.menu-links a {
+	padding-left: 1.3rem;
+}
+.menu-links a:first-child {
+	padding-left: 0;
+}

@@ -1,0 +1,74 @@
+@use '../abstracts/mixins' as *;
+@use '../abstracts/grid-config' as *;
+
+/*
+**********************************************************************************************
+*Project pages: layout helpers for the HTML in src/projects/*.html*
+**********************************************************************************************
+*/
+.work-body .cols {
+	display: flex;
+	gap: 2em;
+	align-items: center;
+	margin-bottom: 2rem;
+}
+.work-body .col {
+	box-sizing: border-box;
+	flex: 1 1 0;
+	min-width: 0;
+}
+@include up(770px) {
+	@each $n, $w in $cols {
+		.work-body .cols > .col-#{$n} {
+			flex: 0 1 $w;
+		}
+	}
+}
+.work-body .col-center {
+	text-align: center;
+}
+.work-body .col-center img {
+	margin: 0 auto;
+}
+.work-body .center {
+	text-align: center;
+}
+.work-body .center img {
+	margin: 0 auto;
+}
+.work-body .spacer {
+	height: 2rem;
+}
+.work-body img {
+	display: block;
+	height: auto;
+	max-width: 100%;
+}
+.work-body figure {
+	margin: 0;
+}
+.work-body a {
+	text-decoration: underline;
+}
+.work-body a:hover {
+	text-decoration: none;
+}
+.work-body p {
+	line-height: 1.5;
+}
+.work-body h4 {
+	margin-top: 0;
+}
+@include down(769px) {
+	.work-body .cols {
+		flex-direction: column;
+		gap: 1em;
+	}
+	.work-body .cols-reverse {
+		flex-direction: column-reverse;
+	}
+	.work-body .col {
+		flex: none;
+		width: 100%;
+	}
+}

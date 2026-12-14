@@ -1,0 +1,35 @@
+@use '../abstracts/mixins' as *;
+
+/* 
+***********************************************
+*Footer*
+***********************************************
+*/
+.footer {
+	margin-top: 4rem;
+	padding: 4rem 0 8rem;
+	border-top: 1px solid var(--light)
+}
+.footer-links a {
+	padding-left: 1.3rem;
+}
+.footer-links li:first-child a {
+	padding-left: 0;
+}
+@include down(900px) {
+	.footer {
+		padding: 3rem 0 4rem;
+	}
+	.footer-links {
+		text-align: center!important;
+	}
+	.footer-links a {
+		display: block;
+		padding-left: 0;
+		margin-bottom: 1rem;
+	}
+	.footer-legal {
+		font-size: 0.9rem;
+		text-align: center!important;
+	}
+}

@@ -1,5 +1,6 @@
 import { createApp } from 'vue'
 import App from './App.vue'
+import './assets/scss/main.scss'
 
 // The hero animation (.lds-app) depends on the element height. Wait for
 // the web font so the text doesn't reflow (and the animation jump) mid-way.

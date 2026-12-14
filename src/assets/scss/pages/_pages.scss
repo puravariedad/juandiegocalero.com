@@ -1,0 +1,200 @@
+@use '../abstracts/mixins' as *;
+
+/* 
+**********************************************************************************************
+*Pages*
+**********************************************************************************************
+*/
+.about-page {
+	padding-bottom: 6rem;
+}
+.one img {
+	border-top-right-radius: 8px;
+	margin-right: -62px;
+}
+.min-sp img,
+.one img {
+	margin-top: -50px;
+}
+.heroe-action .chev {
+	margin-left: 1rem;
+}
+.skip-projects {
+	display: flex;
+	gap: 2rem;
+	justify-content: space-between;
+	margin-top: 4rem;
+}
+.skip-projects-side {
+	flex: 1;
+}
+.skip-projects-next {
+	text-align: right;
+}
+.skip-projects a {
+	display: flex;
+	align-items: center;
+}
+.skip-projects-next a {
+	justify-content: flex-end;
+}
+.skip-projects small {
+	display: block;
+	font-size: 0.9rem;
+	opacity: 0.7;
+}
+.flex-m {
+	display: flex;
+	align-items: center;
+}
+@include down(1200px) {
+	.heroe-img {
+		margin-top: 2rem;
+		width: 100%;
+	}
+}
+@include down(900px) {
+	.btn-home {
+		margin-bottom: 1rem;
+	}
+}
+.row-works .card-snippet {
+	margin: 1rem
+}
+.work {
+	margin-bottom: 4rem;
+}
+.work-header h1,
+.work-header h2 {
+	overflow-wrap: anywhere;
+}
+.work-header {
+	margin-bottom: 6rem;
+	z-index: -2;
+}
+.work-container {
+	margin: 0 auto 3rem;
+	max-width: 550px;
+}
+.work-body h3 {
+	border-bottom: 1px solid var(--gray);
+	padding-bottom: 1rem;
+}
+h3.work-post--clear {
+	border-bottom: 0;
+	padding-bottom: 0;
+}
+.work-spacer {
+	margin-top: 5rem;
+}
+.work-spacer-plus {
+	margin-top: 7rem;
+}
+.work-main img {
+	height: auto;
+}
+.wefox-container {
+	max-width: 873px;
+	margin: 0 auto;
+}
+.wefox-container img {
+	width: 100%;
+	height: auto;
+}
+.wid-700 {
+	max-width: 700px;
+	height: auto !important;
+}
+@include down(600px) {
+	.work img {
+		width: 100%;
+	}
+	.work-spacer,
+	.work-spacer-plus {
+		margin-top: 1rem;
+	}
+	.work-main img {
+		max-width: 100%;
+		margin-bottom: 1rem;
+		height: auto !important;
+	}
+}
+@include up(600px) {
+	.wefox-container .flex img {
+		margin-right: 2rem;
+		width: calc(45% - 2rem);
+	}
+	.work-grid img {
+		width: 33%;
+	}
+	.work-grid-sm img {
+		width: 25%;
+	}
+	.one--grid img {
+		margin: 0.5rem;
+		width: calc(30% - 0.5rem);
+	}
+	.promo--grid {
+		margin-bottom: 3rem;
+	}
+	.promo--grid img:first-child {
+		margin-right: 0;
+	}
+	.promo--grid img {
+		width: calc(25% - 1rem) !important;
+		margin: 0.5rem;
+		margin-right: 0.5rem !important;
+	}
+}
+.lds-app {
+	animation: slideInFromBottom 1s ease-out 0s 1;
+	position: relative;
+}
+@keyframes slideInFromBottom {
+	0% {
+		transform: translateY(100%);
+		opacity: 0.5;
+	}
+	to {
+		transform: translateY(0);
+		opacity: 1;
+	}
+}
+.lds-ring {
+	display: inline-block;
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%, -50%);
+	width: 120px;
+	height: 120px;
+}
+.lds-ring div {
+	box-sizing: border-box;
+	display: block;
+	position: absolute;
+	width: 104px;
+	height: 104px;
+	margin: 12px;
+	border-radius: 50%;
+	animation: lds-ring 1.2s cubic-bezier(0.5, 0, 0.5, 1) infinite;
+	border: 12px solid transparent;
+	border-top-color: #3a84f3;
+}
+.lds-ring div:first-child {
+	animation-delay: -0.45s;
+}
+.lds-ring div:nth-child(2) {
+	animation-delay: -0.3s;
+}
+.lds-ring div:nth-child(3) {
+	animation-delay: -0.15s;
+}
+@keyframes lds-ring {
+	0% {
+		transform: rotate(0deg);
+	}
+	to {
+		transform: rotate(1turn);
+	}
+}

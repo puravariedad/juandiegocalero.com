@@ -1,0 +1,35 @@
+/* 
+    **********************************************************************************************
+    *Main*
+    **********************************************************************************************
+*/
+html {
+	scroll-behavior: smooth;
+}
+body {
+	background: var(--bg);
+	color: var(--prim);
+	font-family: "DM Sans", sans-serif;
+	font-size: 18px;
+	margin: 0;
+}
+::selection {
+	background: var(--light);
+	color: var(--prim);
+}
+a {
+	color: var(--prim);
+	text-decoration: none;
+	transition: all 0.5s ease;
+}
+a:hover {
+	color: #3a84f3;
+	color: var(--sec);
+}
+.line, hr {
+	background: var(--prim);
+	border-radius: 6px;
+	border: 0;
+	max-width: 340px;
+	height: 2px;
+}

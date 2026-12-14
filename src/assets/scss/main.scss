@@ -1,0 +1,32 @@
+/*
+Theme Name: Juandiego Portfolio
+Theme URI: http://www.juandiegocalero.com/
+Author: @puravariedad
+Author URI: http://juandiegocalero.com/
+Description: Very very very simple theme the power of css and php
+Version: 1.2
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: bootstrapchile
+*/
+
+
+@use 'abstracts/mixins';
+@use 'abstracts/grid-config';
+@use 'base/fonts';
+@use 'base/variables';
+@use 'base/base';
+@use 'base/typography';
+@use 'base/modules';
+@use 'components/buttons';
+@use 'components/cards';
+@use 'components/blobs';
+@use 'components/circles';
+@use 'layout/grid';
+@use 'layout/layout';
+@use 'layout/header';
+@use 'layout/hero';
+@use 'layout/footer';
+@use 'pages/pages';
+@use 'pages/about';
+@use 'pages/project-pages';

@@ -1,0 +1,29 @@
+/* 
+**********************************************************************************************
+*About page*
+**********************************************************************************************
+*/
+.about-page .pf {
+	z-index: 1;
+}
+.about_flex {
+	display: flex;
+	align-items: flex-start;
+}
+.about_flex .avatar_flex {
+	border-radius: 999px;
+	display: block;
+	flex-shrink: 0;
+	height: 140px;
+	margin-right: 1rem;
+	object-fit: cover;
+	width: 140px;
+}
+.about_flex .h4 {
+	margin-top: 0;
+}
+body:has(.about-page) .footer {
+	background: var(--bg);
+	position: relative;
+	z-index: 2;
+}

@@ -1,0 +1,27 @@
+@use '../abstracts/mixins' as *;
+
+/* 
+**********************************************************************************************
+*Blobs*
+**********************************************************************************************
+*/
+.bg-blob {
+	padding: 1.5rem;
+	position: relative;
+}
+.bg-blob img {
+	width: 100%;
+	height: auto;
+}
+.bg- {
+	z-index: -2;
+	position: absolute;
+	top: -3rem;
+	left: 0;
+}
+@include down(900px) {
+	.d-blob-m {
+		margin: 5rem auto;
+		max-width: 60%;
+	}
+}

@@ -1,0 +1,75 @@
+/* 
+**********************************************************************************************
+*Fonts*
+**********************************************************************************************
+*/
+.display,
+h1,
+h2,
+h3,
+h4 {
+	font-weight: 400;
+}
+.display {
+	font-size: 72px;
+}
+.h1,
+h1 {
+	font-size: 42px;
+}
+.h2,
+h2 {
+	font-size: 32px;
+}
+.h3,
+h3 {
+	font-size: 28px;
+}
+.h4,
+h4 {
+	font-size: 22px;
+}
+.small, small {
+	font-size: 0.89rem
+}
+.text-left {
+	text-align: left;
+}
+.text-right {
+	text-align: right;
+}
+.text-center {
+	text-align: center;
+}
+/*figure {
+border: 1px solid #c4c4c4;
+margin: 1em 0;
+padding: 1em;
+}
+figcaption {
+background-color: #e8e8e8;
+border-top: 0;
+padding: 1em;
+}*/
+code {
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+	border-radius: 8px;
+	background-color: var(--prim);
+	color: var(--bg);
+	display: block;
+	font-family: Menlo, Monaco, Consolas, "Courier New", monospace;
+	font-size: 0.9em;
+	overflow-y: scroll;
+	text-align: left;
+	padding: 1.5em;
+}
+code span {
+	color: #0c3;
+}
+.comment {
+	color: #888;
+}
+.tab {
+	padding-left: 2em;
+}
